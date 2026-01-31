@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+nltk
+deep-translator
+langdetect
+groq
